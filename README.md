@@ -39,6 +39,7 @@ This repository is a curated collection of resources that's helped me break into
 ## Resume Tools
 
 - **[Jobscan](https://www.jobscan.co/)** - Scans your resume against a job description to check ATS (applicant tracking system) compatibility and keyword match
+- **[ResumeAI](https://withresumeai.com/)** - AI resume builder with a free ATS checker (3/day anonymous, 10/day free account) and the open State of ATS 2026 dataset (738 employers, 704 portal-verified; Workday 37.9%). Live leaderboard is paid placement/visibility only — not pay-for-score
 - **[r/cybersecurity Resume Reviews](https://www.reddit.com/r/cybersecurity/)** - Community members regularly post resumes for free peer feedback
 - **[Cyber Jobs Hunting Server](https://discord.com/invite/cyber-jobs-hunting-777881374555897886)** - Cybersecurity-specific resume reviews and interview preparation assistance 
 
