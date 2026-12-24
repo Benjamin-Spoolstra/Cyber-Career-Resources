@@ -18,6 +18,7 @@ This repository is a curated collection of resources that's helped me break into
 | [Brian's Job Search](https://briansjobsearch.com/) | A hand-curated list of cybersecurity-focused job boards and resources maintained by the community |
 | [New Grad Jobs – Cybersecurity](https://www.newgrad-jobs.com/entry-level-jobs/cyber-security) | Filters specifically for entry-level and new-grad cybersecurity roles |
 | [Skillsire](https://skillsire.com/) | Tech-focused job board connecting candidates with roles across IT and security |
+| [CybersecurityJobs.io](https://cybersecurityjobs.io/) | Dedicated cybersecurity job board aggregating security engineering, SOC, AppSec, and InfoSec roles directly from company career pages |
 
 ### Remote-Only
 
